@@ -1,4 +1,4 @@
-# 16S rRNA V3–V4 Amplicon Sequencing Pipeline
+# 16S rRNA V3–V4 Amplicon Sequencing analysis
 
 Reproducible QIIME 2, DADA2, SILVA 138, and PICRUSt2 workflow for paired-end 16S rRNA (V3–V4) amplicon sequencing analysis. The pipeline processes raw paired-end Illumina reads from primer trimming and ASV denoising to taxonomic classification, summary tables, functional pathway prediction (EC, KO, MetaCyc), and publication-ready figures.
 
